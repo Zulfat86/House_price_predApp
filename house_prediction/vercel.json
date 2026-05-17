@@ -1,0 +1,15 @@
+{
+  "builds": [
+    {
+      "src": "house_prediction/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "house_prediction/wsgi.py"
+    }
+  ]
+}
